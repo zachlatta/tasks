@@ -7,25 +7,25 @@
 class Tasks < Formula
   desc "PostgreSQL-backed task management with CLI, web, and MCP interfaces"
   homepage "https://github.com/zachlatta/tasks"
-  version "0.0.0.37"
+  version "0.0.0.38"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/zachlatta/tasks/releases/download/edge/tasks_edge-SNAPSHOT-7f20512_darwin_arm64.tar.gz"
-      sha256 "accfb5947b32a143dbd814ded1fc89650547fde60050db32c45f11903be033ff"
+      url "https://github.com/zachlatta/tasks/releases/download/edge/tasks_edge-SNAPSHOT-5450b46_darwin_arm64.tar.gz"
+      sha256 "4b7f5a926ce0c4b120427c716eb704705c5910f87d4829790838338fec94163e"
     else
-      url "https://github.com/zachlatta/tasks/releases/download/edge/tasks_edge-SNAPSHOT-7f20512_darwin_amd64.tar.gz"
-      sha256 "b3e811f4f5c409bc1a290291cc909c617e88b04dba71564cad5be20cee2b042c"
+      url "https://github.com/zachlatta/tasks/releases/download/edge/tasks_edge-SNAPSHOT-5450b46_darwin_amd64.tar.gz"
+      sha256 "cd1da33bf15666516db963b41a2c4437a2dc33c9ca2204988d6b45944d4082ad"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/zachlatta/tasks/releases/download/edge/tasks_edge-SNAPSHOT-7f20512_linux_arm64.tar.gz"
-      sha256 "2984a6e6cb6211e98397a74ead9ed4ab2456b1fd851694eeec8fdd4717c40cde"
+      url "https://github.com/zachlatta/tasks/releases/download/edge/tasks_edge-SNAPSHOT-5450b46_linux_arm64.tar.gz"
+      sha256 "4c618cec48e49f6f70ae0bc319400e672117466c516efa892b0fc6a86cd059be"
     else
-      url "https://github.com/zachlatta/tasks/releases/download/edge/tasks_edge-SNAPSHOT-7f20512_linux_amd64.tar.gz"
-      sha256 "4e81710a6c65ce9aa09ef5e9cfc1e8d3f0e4b1f6d02a733c7f3d01fd0c70b0b4"
+      url "https://github.com/zachlatta/tasks/releases/download/edge/tasks_edge-SNAPSHOT-5450b46_linux_amd64.tar.gz"
+      sha256 "114b563fc87eab7dbf519b045791008c2bfacb70b1f9a0fc1a12d60cab82c412"
     end
   end
 
@@ -34,6 +34,6 @@ class Tasks < Formula
   end
 
   test do
-    assert_equal "edge-SNAPSHOT-7f20512\n", shell_output("#{bin}/tasks version")
+    assert_equal "edge-SNAPSHOT-5450b46\n", shell_output("#{bin}/tasks version")
   end
 end
